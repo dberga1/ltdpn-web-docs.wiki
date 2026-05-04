@@ -9,7 +9,7 @@ Aggiornata automaticamente dagli agenti AI ad ogni deploy.
 
 | Documento | Contenuto |
 |-----------|-----------|
-| [Panoramica](Architettura-Panoramica) | Schema generale, componenti, costi, principi |
+| [[Panoramica]](Architettura-Panoramica) | Schema generale, componenti, costi, principi |
 | [Sviluppo e CI/CD](Architettura-Sviluppo-CICD) | GitHub, GitHub Actions, Astro, agenti Claude |
 | [Hosting](Architettura-Hosting) | Aruba, Cloudflare, configurazione .htaccess |
 | [Database e Backend](Architettura-Database-Backend) | Supabase: DB, Auth, Edge Functions |
