@@ -2,7 +2,7 @@
 
 ## GitHub
 
-**Repo:** `github.com/[org]/tenda-padre-nostro-website`  
+**Repo:** `github.com/dberga1/ltdpn-web`  
 **Visibilità:** Private  
 **Piano:** Free (include Dependabot, secret scanning, GitHub Actions)
 
