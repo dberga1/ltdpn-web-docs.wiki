@@ -115,4 +115,4 @@ Tutti i dati personali degli utenti sono memorizzati in Unione Europea:
 
 ---
 
-*Vedi il [diagramma visivo](../diagramma-architettura.html) per la rappresentazione grafica completa con connessioni.*
+*Vedi il [diagramma visivo](../docs/diagramma-architettura.html) per la rappresentazione grafica completa con connessioni.*
