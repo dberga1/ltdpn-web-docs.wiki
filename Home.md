@@ -16,6 +16,7 @@ Aggiornata automaticamente dagli agenti AI ad ogni deploy.
 | [Pagamenti e Shop](Architettura-Pagamenti-Shop) | Stripe, Snipcart, donazioni ricorrenti |
 | [Email e Newsletter](Architettura-Email-Newsletter) | Brevo, campagne, liste, agente newsletter |
 | [Asset e Media](Architettura-Asset-Media) | Cloudinary DAM, struttura cartelle, Google Maps, PassKit |
+| [Social Media](Architettura-Social-Media) | Buffer, agente AI, Instagram, Facebook, workflow approvazione |
 | [Sicurezza](Architettura-Sicurezza) | OWASP ZAP, headers, Dependabot, Lighthouse CI |
 
 ---

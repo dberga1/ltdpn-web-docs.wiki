@@ -96,6 +96,32 @@ Nessuna dipendenza esterna bloccante. Tutto può procedere in parallelo.
 
 ---
 
+## Fase 1b — Social Media (in parallelo alla Fase 1)
+**Timeline:** Settimane 2-4, in parallelo al sito base  
+**Costo mensile aggiuntivo:** €0 (Buffer free) + ~€0.50 Claude API  
+**Prerequisiti:** Account Instagram Business e Facebook Page creati, Buffer collegato
+
+### Da fare
+- [ ] Crea Facebook Page dell'associazione
+- [ ] Crea account Instagram Business collegato alla Facebook Page
+- [ ] Crea account Buffer con email associazione
+- [ ] Collega Instagram e Facebook Page a Buffer
+- [ ] Crea cartella `social-approved/` su Cloudinary con foto già approvate per social
+- [ ] Definisci consenso immagini: raccogli consenso scritto da volontari per foto social
+- [ ] Ottieni `BUFFER_ACCESS_TOKEN` e aggiungilo a GitHub Secrets
+- [ ] Crea script `scripts/agents/social-agent.js`
+- [ ] Aggiungi job social al workflow `maintenance.yml` (cron lunedì 09:00)
+- [ ] Aggiungi trigger automatico da Supabase Edge Function su nuovo evento
+- [ ] Test: genera bozza manuale, verifica arrivo su Buffer, approva e pubblica
+- [ ] Imposta orari ottimali su Buffer: Instagram gio 18:30, Facebook lun/mer 10:00
+
+### Dipendenze tecniche
+- Instagram Business richiede una Facebook Page collegata
+- Buffer free: max 10 post in coda per canale — sufficiente per frequenza associativa
+- Il trigger automatico da eventi richiede Supabase (Fase 2) — nel frattempo usa trigger manuale
+
+---
+
 ## Fase 5 — Shop online
 **Timeline:** Anno 2  
 **Costo mensile aggiuntivo:** Snipcart €20  
@@ -127,4 +153,4 @@ Nessuna dipendenza esterna bloccante. Tutto può procedere in parallelo.
 | Multilingua (italiano + inglese) | Astro i18n supportato nativamente |
 | QR code check-in eventi | Integra con il pass wallet già previsto |
 | App mobile (PWA) | Il sito Astro può diventare PWA con service worker |
-| Integrazione social media | Auto-post su Facebook/Instagram alla pubblicazione di eventi |
+| Aste benefiche custom | Supabase Realtime + Stripe. Valutare dopo esperienza con CharityStars/eBay. |
