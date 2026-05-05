@@ -10,7 +10,7 @@
 - [X] Creazione repository GitHub
 - [ ] Inizializzazione progetto Astro 4
 - [ ] Migrazione contenuti da WordPress a file sorgente
-- [ ] Configurazione GitHub Actions (pipeline base)
+- [X] Configurazione GitHub Actions (pipeline base)
 - [ ] Setup agenti Claude (contenuto, immagini, QA)
 - [ ] Upload foto DJI su Cloudinary con ottimizzazione
 - [ ] Configurazione Aruba: svuotare public_html, caricare .htaccess
