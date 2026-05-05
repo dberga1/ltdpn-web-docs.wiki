@@ -7,7 +7,7 @@
 
 ### Da fare
 - [ ] Backup WordPress esistente (database SQL + file)
-- [ ] Creazione repository GitHub
+- [X] Creazione repository GitHub
 - [ ] Inizializzazione progetto Astro 4
 - [ ] Migrazione contenuti da WordPress a file sorgente
 - [ ] Configurazione GitHub Actions (pipeline base)
