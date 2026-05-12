@@ -1,6 +1,6 @@
 # Roadmap
 
-> Aggiornata maggio 2026. Riflette lo stato reale del progetto.
+> Aggiornata maggio 2026 (12/05). Riflette lo stato reale del progetto.
 
 ---
 
@@ -17,11 +17,16 @@
 - [x] Sezione eventi aggiornata con calendario reale 2026
 - [x] Privacy policy e cookie policy pubblicate
 - [x] Form contatti funzionante — PHP mailer su Aruba, email a info@latendadelpadrenostro.it
+- [x] Sezione newsletter in homepage con iscrizione Brevo (lista Newsletter generale)
+- [x] Automazione Brevo: email di benvenuto automatica all'iscrizione
 
 ### Da completare
 - [ ] Google Maps nella sezione contatti in homepage (attualmente placeholder SVG)
 - [ ] Deploy produzione su latendadelpadrenostro.it (staging ok, produzione non ancora deployata)
-- [ ] Abilitare PHP su sottodominio staging Aruba (per testare form anche su staging)
+- [ ] Google Maps nella sezione contatti in homepage (attualmente placeholder SVG)
+- [ ] Deploy produzione su latendadelpadrenostro.it (staging ok, produzione non ancora deployata)
+- [ ] Abilitare PHP su sottodominio staging Aruba (per testare form e newsletter anche su staging)
+- [ ] Template email Brevo newsletter da rifinire graficamente (logo, colori brand)
 - [ ] Verifica Lighthouse ≥ 90 su tutti gli indicatori
 - [ ] Setup UptimeRobot per monitoraggio uptime
 
@@ -90,7 +95,7 @@ Progetto parallelo: mosaico interattivo per l'evento annuale.
 | Idea | Note |
 |------|-------|
 | Analytics privacy-first | Plausible (€9/mese, no cookie banner) o Umami (self-hosted, gratuito). Da valutare dopo go-live. |
-| Newsletter | Brevo o Mailchimp. Da valutare quando c'è una base utenti. |
+| ~~Newsletter~~ | ✅ Implementata con Brevo — lista Newsletter generale, automazione benvenuto attiva. |
 | Blog / news associazione | Astro content collections supporta markdown nativamente. |
 | Social media automation | Buffer + script AI per post automatici da eventi. |
 | App mobile (PWA) | Il sito Astro può diventare PWA con service worker. |
