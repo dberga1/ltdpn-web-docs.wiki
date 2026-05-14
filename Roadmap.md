@@ -21,10 +21,8 @@
 - [x] Automazione Brevo: email di benvenuto automatica all'iscrizione
 
 ### Da completare
-- [ ] Google Maps nella sezione contatti in homepage (attualmente placeholder SVG)
-- [ ] Deploy produzione su latendadelpadrenostro.it (staging ok, produzione non ancora deployata)
-- [ ] Google Maps nella sezione contatti in homepage (attualmente placeholder SVG)
-- [ ] Deploy produzione su latendadelpadrenostro.it (staging ok, produzione non ancora deployata)
+- [x] Google Maps nella sezione contatti in homepage (iframe embed senza API key)
+- [ ] Deploy produzione su latendadelpadrenostro.it — workflow pronto, mancano 3 secret GitHub: `PROD_FTP_SERVER`, `PROD_FTP_USER`, `PROD_FTP_PASS`
 - [ ] Abilitare PHP su sottodominio staging Aruba (per testare form e newsletter anche su staging)
 - [ ] Template email Brevo newsletter da rifinire graficamente (logo, colori brand)
 - [ ] Verifica Lighthouse ≥ 90 su tutti gli indicatori
