@@ -100,3 +100,4 @@ Progetto parallelo: mosaico interattivo per l'evento annuale.
 | Wallet pass eventi | PassKit (€20/mese). Da valutare con fase eventi avanzata. |
 | Shop online manufatti | Snipcart (€20/mese) + Stripe già configurato. Anno 2. |
 | Multilingua IT/EN | Astro i18n supportato nativamente. |
+| Eventi come schede separate + modulo per collaboratore | Ogni evento in un file `src/content/eventi/*.md` (titolo, data, luogo, tipo, descrizione, locandina, in evidenza): la homepage genera le schede, le ordina per data e nasconde quelle scadute. Grafica invariata. Il collaboratore eventi invia i dati con un modulo GitHub "Nuovo evento" (issue form) e approva su staging; build e deploy restano manuali. Da fare quando gli aggiornamenti eventi diventano frequenti. Primo passo verso la Fase 3. |
